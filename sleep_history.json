@@ -1,0 +1,882 @@
+[
+  {
+    "timestamp": "2026-03-30T22:52:21.911427",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.67,
+      "Average": 0.32,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:52:42.818192",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:52:56.543658",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:52:57.422861",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:52:58.595564",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:52:59.325401",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:53:00.128424",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:53:00.642808",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:53:01.113154",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:53:01.380125",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:53:01.596103",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:53:01.812841",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:53:02.063211",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:53:02.384649",
+    "input_data": {
+      "sleep_duration": 9.0,
+      "bedtime_hour": 23.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 2,
+      "exercise_duration": 40,
+      "screen_time": 30,
+      "stress_level": 6,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.65,
+      "Average": 0.34,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:11.512532",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:13.320255",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:13.580480",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:13.885633",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:14.695909",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:15.477680",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:16.277648",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:16.975638",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:17.843278",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:18.408243",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:18.768934",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:19.326930",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:19.633504",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:19.882660",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T17:57:20.185758",
+    "input_data": {
+      "sleep_duration": 10.071428571428571,
+      "bedtime_hour": 21.0,
+      "wakeup_hour": 7.0,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.13,
+      "Average": 0.79,
+      "Good": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-08T18:27:19.549359",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 0,
+      "wakeup_hour": 7,
+      "caffeine_intake": 0,
+      "exercise_duration": 0,
+      "screen_time": 60,
+      "stress_level": 10,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.87,
+      "Average": 0.12,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-04-08T18:27:27.987994",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 0,
+      "wakeup_hour": 7,
+      "caffeine_intake": 0,
+      "exercise_duration": 0,
+      "screen_time": 60,
+      "stress_level": 10,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.87,
+      "Average": 0.12,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-04-08T18:27:28.139550",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 0,
+      "wakeup_hour": 7,
+      "caffeine_intake": 0,
+      "exercise_duration": 0,
+      "screen_time": 60,
+      "stress_level": 10,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.87,
+      "Average": 0.12,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-04-08T18:27:29.818009",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 0,
+      "wakeup_hour": 7,
+      "caffeine_intake": 0,
+      "exercise_duration": 0,
+      "screen_time": 60,
+      "stress_level": 10,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.87,
+      "Average": 0.12,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-04-08T18:27:33.641656",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 0,
+      "wakeup_hour": 7,
+      "caffeine_intake": 0,
+      "exercise_duration": 0,
+      "screen_time": 60,
+      "stress_level": 10,
+      "mood": 2,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.87,
+      "Average": 0.12,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-04-13T19:17:15.151833",
+    "input_data": {
+      "sleep_duration": 7.9720279720279725,
+      "bedtime_hour": 23,
+      "wakeup_hour": 7,
+      "caffeine_intake": 1,
+      "exercise_duration": 0,
+      "screen_time": 60,
+      "stress_level": 8,
+      "mood": 1,
+      "interruptions": 1
+    },
+    "predicted_quality": "Poor",
+    "probabilities": {
+      "Poor": 0.88,
+      "Average": 0.11,
+      "Good": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-04-13T19:30:07.132941",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 23,
+      "wakeup_hour": 7,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Good",
+    "probabilities": {
+      "Poor": 0.01,
+      "Average": 0.47,
+      "Good": 0.52
+    }
+  },
+  {
+    "timestamp": "2026-04-13T19:38:06.337621",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 23,
+      "wakeup_hour": 7,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Good",
+    "probabilities": {
+      "Poor": 0.01,
+      "Average": 0.47,
+      "Good": 0.52
+    }
+  },
+  {
+    "timestamp": "2026-04-13T19:38:07.137636",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 23,
+      "wakeup_hour": 7,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Good",
+    "probabilities": {
+      "Poor": 0.01,
+      "Average": 0.47,
+      "Good": 0.52
+    }
+  },
+  {
+    "timestamp": "2026-04-13T19:38:08.954548",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 23,
+      "wakeup_hour": 7,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Good",
+    "probabilities": {
+      "Poor": 0.01,
+      "Average": 0.47,
+      "Good": 0.52
+    }
+  },
+  {
+    "timestamp": "2026-04-13T19:38:22.904088",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 23,
+      "wakeup_hour": 7,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Good",
+    "probabilities": {
+      "Poor": 0.01,
+      "Average": 0.47,
+      "Good": 0.52
+    }
+  },
+  {
+    "timestamp": "2026-04-13T19:38:24.154612",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 23,
+      "wakeup_hour": 7,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Good",
+    "probabilities": {
+      "Poor": 0.01,
+      "Average": 0.47,
+      "Good": 0.52
+    }
+  },
+  {
+    "timestamp": "2026-04-13T19:38:25.404094",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 23,
+      "wakeup_hour": 7,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Good",
+    "probabilities": {
+      "Poor": 0.01,
+      "Average": 0.47,
+      "Good": 0.52
+    }
+  },
+  {
+    "timestamp": "2026-04-13T19:38:26.687901",
+    "input_data": {
+      "sleep_duration": 7.0,
+      "bedtime_hour": 23,
+      "wakeup_hour": 7,
+      "caffeine_intake": 1,
+      "exercise_duration": 30,
+      "screen_time": 30,
+      "stress_level": 5,
+      "mood": 1,
+      "interruptions": 0
+    },
+    "predicted_quality": "Good",
+    "probabilities": {
+      "Poor": 0.01,
+      "Average": 0.47,
+      "Good": 0.52
+    }
+  },
+  {
+    "timestamp": "2026-04-13T19:48:35.659002",
+    "input_data": {
+      "sleep_duration": 6.433566433566434,
+      "bedtime_hour": 22,
+      "wakeup_hour": 7,
+      "caffeine_intake": 1,
+      "exercise_duration": 0,
+      "screen_time": 66,
+      "stress_level": 4,
+      "mood": 2,
+      "interruptions": 0
+    },
+    "predicted_quality": "Average",
+    "probabilities": {
+      "Poor": 0.33,
+      "Average": 0.58,
+      "Good": 0.09
+    }
+  }
+]
